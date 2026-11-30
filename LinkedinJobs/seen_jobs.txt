@@ -7255,3 +7255,5 @@
 4496325668 | Lead Salesforce Developer [T500-31167] | https://in.linkedin.com/jobs/view/lead-salesforce-developer-t500-31167-at-talent500-4496325668
 4496321410 | DEVELOPER L3 | https://in.linkedin.com/jobs/view/developer-l3-at-wipro-4496321410
 4496326268 | Technical Lead - Salesforce CPQ / RCA | https://in.linkedin.com/jobs/view/technical-lead-salesforce-cpq-rca-at-osf-digital-4496326268
+4496523635 | MTS/SMTS/LMTS/ Software Engineer | https://in.linkedin.com/jobs/view/mts-smts-lmts-software-engineer-at-salesforce-4496523635
+4496506967 | Senior Technical Architect - Revenue Cloud / Loyalty Management / Consumer Goods | https://in.linkedin.com/jobs/view/senior-technical-architect-revenue-cloud-loyalty-management-consumer-goods-at-salesforce-ad-4496506967
