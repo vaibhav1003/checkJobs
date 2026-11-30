@@ -7250,3 +7250,8 @@
 4488179386 | System Analyst | https://in.linkedin.com/jobs/view/system-analyst-at-salesforce-4488179386
 4488409284 | Senior Manager – CRM, Field Experience Engineering Lead | https://in.linkedin.com/jobs/view/senior-manager-%E2%80%93-crm-field-experience-engineering-lead-at-bristol-myers-squibb-4488409284
 4495603902 | Integration Specialist | https://in.linkedin.com/jobs/view/integration-specialist-at-talentgigs-4495603902
+4495927139 | Senior Salesforce Developer | https://in.linkedin.com/jobs/view/senior-salesforce-developer-at-capital-numbers-4495927139
+4495694765 | Senior Salesforce Developer | https://in.linkedin.com/jobs/view/senior-salesforce-developer-at-randstad-enterprise-4495694765
+4496325668 | Lead Salesforce Developer [T500-31167] | https://in.linkedin.com/jobs/view/lead-salesforce-developer-t500-31167-at-talent500-4496325668
+4496321410 | DEVELOPER L3 | https://in.linkedin.com/jobs/view/developer-l3-at-wipro-4496321410
+4496326268 | Technical Lead - Salesforce CPQ / RCA | https://in.linkedin.com/jobs/view/technical-lead-salesforce-cpq-rca-at-osf-digital-4496326268
