@@ -7299,3 +7299,12 @@
 4498939149 | Manager/Senior Manager, Technical Consulting (Salesforce Exp mandatory) | https://in.linkedin.com/jobs/view/manager-senior-manager-technical-consulting-salesforce-exp-mandatory-at-salesforce-ad-4498939149
 4498941281 | Software Development Engineer - III | https://in.linkedin.com/jobs/view/software-development-engineer-iii-at-f5-4498941281
 4498930977 | Principal Consultant – Salesforce | https://in.linkedin.com/jobs/view/principal-consultant-%E2%80%93-salesforce-at-ttec-digital-4498930977
+4490281803 | Senior Salesforce Developer | https://in.linkedin.com/jobs/view/senior-salesforce-developer-at-mitratech-4490281803
+4498424608 | Senior Salesforce CPQ Developer | https://in.linkedin.com/jobs/view/senior-salesforce-cpq-developer-at-nextpower-4498424608
+4496463246 | Manager - Salesforce Developer | https://in.linkedin.com/jobs/view/manager-salesforce-developer-at-macquarie-group-4496463246
+4498406970 | Salesforce Mulesoft Developer | https://in.linkedin.com/jobs/view/salesforce-mulesoft-developer-at-valuelabs-4498406970
+4498417481 | Salesforce LWC- Senior Consultant, Technical Transformation - Sales & Service -Customer | https://in.linkedin.com/jobs/view/salesforce-lwc-senior-consultant-technical-transformation-sales-service-customer-at-deloitte-4498417481
+4498418473 | Customer-AM&C-Salesforce Marketing Data Cloud-Senior Consultant Technical Transformation | https://in.linkedin.com/jobs/view/customer-am-c-salesforce-marketing-data-cloud-senior-consultant-technical-transformation-at-deloitte-4498418473
+4498420422 | Salesforce CPQ- Consultant, Technical Transformation- Sales & Service- Customer | https://in.linkedin.com/jobs/view/salesforce-cpq-consultant-technical-transformation-sales-service-customer-at-deloitte-4498420422
+4498413707 | Salesforce Data 360- Consultant- Sales & Service- Customer | https://in.linkedin.com/jobs/view/salesforce-data-360-consultant-sales-service-customer-at-deloitte-4498413707
+4498460629 | Mulesoft Lead Developer | https://in.linkedin.com/jobs/view/mulesoft-lead-developer-at-letitbex-ai-4498460629
