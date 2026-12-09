@@ -7317,3 +7317,4 @@
 4489768005 | Architect- Salesforce | https://in.linkedin.com/jobs/view/architect-salesforce-at-pepsico-4489768005
 4498683351 | Customer - GPS - AM&C - Agentic AI Platform- Consultant, Technical Transformation | https://in.linkedin.com/jobs/view/customer-gps-am-c-agentic-ai-platform-consultant-technical-transformation-at-deloitte-4498683351
 4499879270 | Salesforce Automation Quality Engineer [T500-29535] | https://in.linkedin.com/jobs/view/salesforce-automation-quality-engineer-t500-29535-at-cibc-india-4499879270
+4500053819 | Software Engineering SMTS (Mulesoft) | https://in.linkedin.com/jobs/view/software-engineering-smts-mulesoft-at-salesforce-ad-4500053819
