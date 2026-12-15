@@ -7333,3 +7333,13 @@
 4484050780 | AI CX Solutions Consultant -  5+yrs - AI tools, Python/Node.js | https://in.linkedin.com/jobs/view/ai-cx-solutions-consultant-5%2Byrs-ai-tools-python-node-js-at-cisco-4484050780
 4476560543 | MAS Oracle NetSuite- Supervisor | https://in.linkedin.com/jobs/view/mas-oracle-netsuite-supervisor-at-rsm-us-llp-4476560543
 4501742119 | System Development Engineer, Salesforce & AWS Developer, Amazon Shipping | https://in.linkedin.com/jobs/view/system-development-engineer-salesforce-aws-developer-amazon-shipping-at-amazon-4501742119
+4501446687 | Salesforce Developer - Apex, LWC, Marketing Cloud | https://in.linkedin.com/jobs/view/salesforce-developer-apex-lwc-marketing-cloud-at-centotech-services-private-limited-4501446687
+4502655507 | Sr Software engineer - Salesforce, Agentic AI | https://in.linkedin.com/jobs/view/sr-software-engineer-salesforce-agentic-ai-at-blue-yonder-4502655507
+4500373928 | Salesforce Integration Engineer | https://in.linkedin.com/jobs/view/salesforce-integration-engineer-at-adroit-india-4500373928
+4501457042 | Salesforce Developer - Marketing Cloud, Data 360 | https://in.linkedin.com/jobs/view/salesforce-developer-marketing-cloud-data-360-at-centotech-services-private-limited-4501457042
+4501436610 | Salesforce Master Developer, Global (Based in Hyderabad, India) | https://in.linkedin.com/jobs/view/salesforce-master-developer-global-based-in-hyderabad-india-at-olympus-corporation-4501436610
+4502633852 | Salesforce Technical Architect - Revenue Cloud | https://in.linkedin.com/jobs/view/salesforce-technical-architect-revenue-cloud-at-salesforce-4502633852
+4502662155 | Salesforce BAU Support Analyst, Team Lead | https://in.linkedin.com/jobs/view/salesforce-bau-support-analyst-team-lead-at-state-street-4502662155
+4502646142 | Manager Technical Consulting (Salesforce Financial Services) | https://in.linkedin.com/jobs/view/manager-technical-consulting-salesforce-financial-services-at-salesforce-4502646142
+4502629226 | B2B Commerce - Technical Lead | https://in.linkedin.com/jobs/view/b2b-commerce-technical-lead-at-gspann-technologies-inc-4502629226
+4502631819 | Salesforce Platform Security Architect - Security Hub | https://in.linkedin.com/jobs/view/salesforce-platform-security-architect-security-hub-at-salesforce-4502631819
