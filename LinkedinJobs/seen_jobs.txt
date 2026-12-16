@@ -7343,3 +7343,6 @@
 4502646142 | Manager Technical Consulting (Salesforce Financial Services) | https://in.linkedin.com/jobs/view/manager-technical-consulting-salesforce-financial-services-at-salesforce-4502646142
 4502629226 | B2B Commerce - Technical Lead | https://in.linkedin.com/jobs/view/b2b-commerce-technical-lead-at-gspann-technologies-inc-4502629226
 4502631819 | Salesforce Platform Security Architect - Security Hub | https://in.linkedin.com/jobs/view/salesforce-platform-security-architect-security-hub-at-salesforce-4502631819
+4503038776 | Senior Salesforce Developer | https://in.linkedin.com/jobs/view/senior-salesforce-developer-at-omnicom-global-solutions-4503038776
+4484016369 | Senior Salesforce Developer | https://in.linkedin.com/jobs/view/senior-salesforce-developer-at-anlage-digital-4484016369
+4490588428 | Sr. Revenue Operations BI Analyst | https://in.linkedin.com/jobs/view/sr-revenue-operations-bi-analyst-at-cyara-4490588428
