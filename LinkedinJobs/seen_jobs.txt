@@ -7351,3 +7351,6 @@
 4503204971 | Summer 2027 Intern - Software Engineer | https://in.linkedin.com/jobs/view/summer-2027-intern-software-engineer-at-salesforce-4503204971
 4493409655 | Salesforce BA | https://in.linkedin.com/jobs/view/salesforce-ba-at-accellor-4493409655
 4494171758 | Application Development & Support Manager | https://in.linkedin.com/jobs/view/application-development-support-manager-at-vertiv-4494171758
+4503276120 | Salesforce Senior Technical Manager - Salesforce Marketing Cloud | https://in.linkedin.com/jobs/view/salesforce-senior-technical-manager-salesforce-marketing-cloud-at-salesforce-ad-4503276120
+4503254500 | Senior Implementation Consultant – CRM Data Migration | https://in.linkedin.com/jobs/view/senior-implementation-consultant-%E2%80%93-crm-data-migration-at-petadata-4503254500
+4503251681 | Full Stack Developer – AI & Data Integrations | https://in.linkedin.com/jobs/view/full-stack-developer-%E2%80%93-ai-data-integrations-at-petadata-4503251681
