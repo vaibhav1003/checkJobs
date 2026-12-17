@@ -7359,3 +7359,10 @@
 4503403300 | TECHNICAL LEAD L1 | https://in.linkedin.com/jobs/view/technical-lead-l1-at-wipro-4503403300
 4501640419 | Customer Relationship Management Lead | https://in.linkedin.com/jobs/view/customer-relationship-management-lead-at-diksha-technologies-4501640419
 4503406197 | TECHNO FUNCTIONAL CONSULTANT L1 | https://in.linkedin.com/jobs/view/techno-functional-consultant-l1-at-wipro-4503406197
+4503460166 | Senior Salesforce Developer - OmniStudio | https://in.linkedin.com/jobs/view/senior-salesforce-developer-omnistudio-at-infotech-consultancy-4503460166
+4501648700 | Salesforce CPQ & Experlogix | https://in.linkedin.com/jobs/view/salesforce-cpq-experlogix-at-novbliss-4501648700
+4502358891 | National-P&P- Salesforce Engineer- Consultant-Re Engage | https://in.linkedin.com/jobs/view/national-p-p-salesforce-engineer-consultant-re-engage-at-deloitte-4502358891
+4502362786 | National-P&P- Salesforce Engineer- Consultant-Re Engage | https://in.linkedin.com/jobs/view/national-p-p-salesforce-engineer-consultant-re-engage-at-deloitte-4502362786
+4502362785 | National-P&P- Salesforce Engineer- Consultant-Re Engage | https://in.linkedin.com/jobs/view/national-p-p-salesforce-engineer-consultant-re-engage-at-deloitte-4502362785
+4502370423 | National-P&P- Salesforce Engineer- Consultant-Re Engage | https://in.linkedin.com/jobs/view/national-p-p-salesforce-engineer-consultant-re-engage-at-deloitte-4502370423
+4503444876 | Technical Architect - Salesforce [T500-31631] | https://in.linkedin.com/jobs/view/technical-architect-salesforce-t500-31631-at-marriott-tech-accelerator-4503444876
