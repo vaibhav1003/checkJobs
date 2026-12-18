@@ -7372,3 +7372,12 @@
 4503786586 | Custom Software Engineer | https://in.linkedin.com/jobs/view/custom-software-engineer-at-accenture-in-india-4503786586
 4503939510 | Salesforce B2B Commerce | https://in.linkedin.com/jobs/view/salesforce-b2b-commerce-at-runmap-infotech-private-ltd-4503939510
 4502089055 | Solutions Architect- Marketing Cloud | https://in.linkedin.com/jobs/view/solutions-architect-marketing-cloud-at-the-ksquare-group-4502089055
+4502510651 | Package Consultant-Salesforce | https://in.linkedin.com/jobs/view/package-consultant-salesforce-at-ibm-4502510651
+4495008801 | Salesforce Technical - Lead Business Transformation Architect - Sales & Service - Customer | https://in.linkedin.com/jobs/view/salesforce-technical-lead-business-transformation-architect-sales-service-customer-at-deloitte-4495008801
+4495011683 | Associate Business Transformation Architect -Sales & Service -Salesforce CPQ Architect | https://in.linkedin.com/jobs/view/associate-business-transformation-architect-sales-service-salesforce-cpq-architect-at-deloitte-4495011683
+4495010746 | Salesforce RCA Architect-Lead Business Transformation Architect-Sales & Services-Customer | https://in.linkedin.com/jobs/view/salesforce-rca-architect-lead-business-transformation-architect-sales-services-customer-at-deloitte-4495010746
+4495025070 | Salesforce RCA Architect-Lead Business Transformation Architect-Sales & Services-Customer | https://in.linkedin.com/jobs/view/salesforce-rca-architect-lead-business-transformation-architect-sales-services-customer-at-deloitte-4495025070
+4495080141 | Associate(Salesforce Analyst), Client Experience Center-Hyderabad - Hyderabad | https://in.linkedin.com/jobs/view/associate-salesforce-analyst-client-experience-center-hyderabad-hyderabad-at-deloitte-4495080141
+4502531474 | Technical Project Manager | https://in.linkedin.com/jobs/view/technical-project-manager-at-adp-4502531474
+4485819142 | Data Lead - Customer Relationship Platform (Salesforce) Operations | https://in.linkedin.com/jobs/view/data-lead-customer-relationship-platform-salesforce-operations-at-novartis-india-4485819142
+4485806749 | Data Lead - Customer Relationship Platform (Salesforce) Operations | https://in.linkedin.com/jobs/view/data-lead-customer-relationship-platform-salesforce-operations-at-novartis-india-4485806749
