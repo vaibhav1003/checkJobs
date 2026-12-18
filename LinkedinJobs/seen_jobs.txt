@@ -7368,3 +7368,5 @@
 4503444876 | Technical Architect - Salesforce [T500-31631] | https://in.linkedin.com/jobs/view/technical-architect-salesforce-t500-31631-at-marriott-tech-accelerator-4503444876
 4503748258 | Salesforce Developer | https://in.linkedin.com/jobs/view/salesforce-developer-at-people-prime-worldwide-4503748258
 4502438986 | AJO (Adobe Journey Optimization) Developer-Consultant Technical Transformation | https://in.linkedin.com/jobs/view/ajo-adobe-journey-optimization-developer-consultant-technical-transformation-at-deloitte-4502438986
+4502472935 | Senior Salesforce Developer | https://in.linkedin.com/jobs/view/senior-salesforce-developer-at-teladoc-health-4502472935
+4503786586 | Custom Software Engineer | https://in.linkedin.com/jobs/view/custom-software-engineer-at-accenture-in-india-4503786586
