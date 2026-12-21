@@ -7386,3 +7386,6 @@
 4459504134 | Adobe Marketo+ AJO, Senior Associate | https://in.linkedin.com/jobs/view/adobe-marketo%2B-ajo-senior-associate-at-pwc-acceleration-center-india-4459504134
 4502813160 | Salesforce Life Sciences Cloud Architect | https://in.linkedin.com/jobs/view/salesforce-life-sciences-cloud-architect-at-teclusion-4502813160
 4458927738 | Commercial Service Architect - Order to Cash | https://in.linkedin.com/jobs/view/commercial-service-architect-order-to-cash-at-eastman-4458927738
+4504575007 | Salesforce Developer | https://in.linkedin.com/jobs/view/salesforce-developer-at-runmap-infotech-private-ltd-4504575007
+4504575065 | Salesforce Loyalty Cloud Developer | https://in.linkedin.com/jobs/view/salesforce-loyalty-cloud-developer-at-gspann-technologies-inc-4504575065
+4502862313 | Senior Flutter Developer | https://in.linkedin.com/jobs/view/senior-flutter-developer-at-welocity-ai-4502862313
