@@ -7389,3 +7389,9 @@
 4504575007 | Salesforce Developer | https://in.linkedin.com/jobs/view/salesforce-developer-at-runmap-infotech-private-ltd-4504575007
 4504575065 | Salesforce Loyalty Cloud Developer | https://in.linkedin.com/jobs/view/salesforce-loyalty-cloud-developer-at-gspann-technologies-inc-4504575065
 4502862313 | Senior Flutter Developer | https://in.linkedin.com/jobs/view/senior-flutter-developer-at-welocity-ai-4502862313
+4504019862 | Senior Salesforce Developer | https://in.linkedin.com/jobs/view/senior-salesforce-developer-at-teladoc-health-4504019862
+4504827714 | Software Engineer III - Salesforce Marketing Cloud | https://in.linkedin.com/jobs/view/software-engineer-iii-salesforce-marketing-cloud-at-jpmorganchase-4504827714
+4504824909 | Senior Lead Software Engineer - Salesforce | https://in.linkedin.com/jobs/view/senior-lead-software-engineer-salesforce-at-jpmorganchase-4504824909
+4495693297 | Business Systems Developer II | https://in.linkedin.com/jobs/view/business-systems-developer-ii-at-pdi-technologies-4495693297
+4504596758 | Salesforce Developer | https://in.linkedin.com/jobs/view/salesforce-developer-at-varite-inc-4504596758
+4504060145 | CPQ Techno Functional Lead | https://in.linkedin.com/jobs/view/cpq-techno-functional-lead-at-teradata-4504060145
