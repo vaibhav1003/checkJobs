@@ -7395,3 +7395,4 @@
 4495693297 | Business Systems Developer II | https://in.linkedin.com/jobs/view/business-systems-developer-ii-at-pdi-technologies-4495693297
 4504596758 | Salesforce Developer | https://in.linkedin.com/jobs/view/salesforce-developer-at-varite-inc-4504596758
 4504060145 | CPQ Techno Functional Lead | https://in.linkedin.com/jobs/view/cpq-techno-functional-lead-at-teradata-4504060145
+4504480271 | Senior Salesforce Engineer (Apex & LWC) - Remote Work | https://in.linkedin.com/jobs/view/senior-salesforce-engineer-apex-lwc-remote-work-at-bairesdev-4504480271
