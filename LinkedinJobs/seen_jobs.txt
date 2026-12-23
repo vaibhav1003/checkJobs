@@ -7396,3 +7396,7 @@
 4504596758 | Salesforce Developer | https://in.linkedin.com/jobs/view/salesforce-developer-at-varite-inc-4504596758
 4504060145 | CPQ Techno Functional Lead | https://in.linkedin.com/jobs/view/cpq-techno-functional-lead-at-teradata-4504060145
 4504480271 | Senior Salesforce Engineer (Apex & LWC) - Remote Work | https://in.linkedin.com/jobs/view/senior-salesforce-engineer-apex-lwc-remote-work-at-bairesdev-4504480271
+4503589985 | Application Developer-Salesforce | https://in.linkedin.com/jobs/view/application-developer-salesforce-at-ibm-4503589985
+4505966353 | Senior Salesforce Developer- SMTS | https://in.linkedin.com/jobs/view/senior-salesforce-developer-smts-at-salesforce-4505966353
+4498576399 | Senior Salesforce Developer, Assistant Manager | https://in.linkedin.com/jobs/view/senior-salesforce-developer-assistant-manager-at-state-street-4498576399
+4505945475 | Salesforce Automation Quality Engineer [T500-29535] | https://in.linkedin.com/jobs/view/salesforce-automation-quality-engineer-t500-29535-at-cibc-india-4505945475
