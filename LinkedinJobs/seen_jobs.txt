@@ -7409,3 +7409,6 @@
 4488528822 | Package Consultant-Salesforce | https://in.linkedin.com/jobs/view/package-consultant-salesforce-at-ibm-4488528822
 4506383014 | TECHNO FUNCTIONAL CONSULTANT L1 | https://in.linkedin.com/jobs/view/techno-functional-consultant-l1-at-wipro-4506383014
 4506642551 | Senior Salesforce Developer, Assistant Manager | https://in.linkedin.com/jobs/view/senior-salesforce-developer-assistant-manager-at-state-street-4506642551
+4505552950 | Salesforce CPQ & Experlogix | https://in.linkedin.com/jobs/view/salesforce-cpq-experlogix-at-novbliss-4505552950
+4506690193 | Salesforce Data Analyst / Data Governance Analyst, Team Lead | https://in.linkedin.com/jobs/view/salesforce-data-analyst-data-governance-analyst-team-lead-at-state-street-4506690193
+4506672860 | Salesforce BAU Support Analyst, Team Lead | https://in.linkedin.com/jobs/view/salesforce-bau-support-analyst-team-lead-at-state-street-4506672860
